@@ -10,7 +10,7 @@ function Portrait() {
       {missing ? (
         <div className="placeholder" role="img" aria-label={`Initials of ${profile.name}`}>{profile.initials}</div>
       ) : (
-        <img src={asset(profile.photo)} alt={`Portrait of ${profile.name}`} width="480" height="600" onError={() => setMissing(true)} />
+        <img src='publicprofile-photo.jpg.png' alt={`Portrait of ${profile.name}`} width="480" height="600" onError={() => setMissing(true)} />
       )}
     </figure>
   );
